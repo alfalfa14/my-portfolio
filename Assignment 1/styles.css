@@ -1,0 +1,32 @@
+body {
+  background-color: rgb(255, 227, 135);
+}
+
+#hobby {
+  color: red;
+}
+
+#eduThird {
+  color: blueviolet;
+}
+
+.edu {
+  color: darkgreen;
+}
+
+a:hover {
+  color: rgb(0, 255, 123);
+}
+
+img {
+  width: 300px;
+  height: 400;
+}
+
+h1{
+    color:rgb(0, 51, 15);
+}
+
+h2{
+    color:maroon;
+}
